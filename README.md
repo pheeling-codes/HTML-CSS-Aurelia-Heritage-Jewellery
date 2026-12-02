@@ -1,6 +1,6 @@
 # HTML-CSS-Aurelia-Heritage-Jewellery
 
-PROJECT 05 — AURELIA
+# AURELIA
 A Contemporary Fine Jewellery House
 
 SCENARIO
